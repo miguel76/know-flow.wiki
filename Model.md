@@ -1,9 +1,18 @@
+The flow model is described recursively below in haskell-like syntax.
 
 ```haskell
-data Flow = Action function |
-            Operation Op Flow |
-            Cascade Flow function |
-            ForEach Flow |
-            Parallel Flow Flow ... Flow
-data Op = Join rightPattern | Filter expression
+data Flow = Action function
+          | Operation Op Flow
+          | Cascade Flow function
+          | ForEach Flow
+          | Parallel Flow Flow ... Flow
+data Op = Join rightPattern | Filter expression | ...
 ```
+
+A `Flow` is built from five primitives:
+* `Action`: any function to be executed, with the current sequence of bindings as input;
+* `Operation`: any SPARQL operation to be executed, with the current sequence of bindings as one of its inputs, followed by further primitives;
+* `Cascade`: any flow, with a function executed after it, with output of the inner flow as input;
+* `ForEach`: the repeated execution of a flow, once for each binding in the input sequence;
+* `Parallel`: the parallel execution of a sequence of flows.
+
