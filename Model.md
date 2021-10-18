@@ -1,4 +1,8 @@
 
 ```haskell
-Flow a = Action f:()->a | Operation QueryOp (Flow a) | Cascade (Flow b) f:(b)->a
+data Flow = Action f:()->() |
+            Operation QueryOp Flow |
+            Cascade Flow f:()->() |
+            ForEach Flow |
+            Parallel Flow Flow
 ```
