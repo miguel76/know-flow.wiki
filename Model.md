@@ -17,5 +17,3 @@ A `Flow` (aka `Task` in the code) is built from five primitives:
 * `Parallel`: the parallel execution of a sequence of flows.
 
 `Op` is any SPARQL operator plus parameters and one of its inputs if binary (e.g., Join). 
-
-Note: `Action` primitive could be dropped (at least formally) if `Op` includes identity operator (in that case, it would be just a special case of `Cascade`.
