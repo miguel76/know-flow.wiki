@@ -1,5 +1,5 @@
-Flows are built on top of each other, usually prepending some operation to some existing flow.
+Flows are built on top of each other, composing them through a set of predefined primitives.
 
-Below the basic commands to build a flow are described, using the FlowBuilder class (currently TaskBuilder in the code).
+
 
 
