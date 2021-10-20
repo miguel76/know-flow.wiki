@@ -1,7 +1,7 @@
 * [Home](Home)
 
 # Prerequisites
-* [Graphs-and-RDF](Graphs and RDF)
+* [Graphs and RDF](Graphs-and-RDF)
 * Bindings
 * SPARQL and Endpoints
 
