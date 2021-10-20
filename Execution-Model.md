@@ -9,6 +9,5 @@ That simplify many common query patterns.
 The first part of the context of execution, the RDF dataset, is shared by all the operations in a flow.
 The second part instead, the sequence of bindings, is modified by the operations.
 
-When a sequence of bindings is not given as input of a flow, it fallback to the default sequence.
-The default sequence of bindings is composed of a single binding with no bound variables (which inside a SPARQL query would be `VALUES () {()}`). 
+When no input sequence of bindings is given, it falls back to the default, i.e. a single binding with no bound variables (which in a SPARQL query would be `VALUES () {()}`). 
 
