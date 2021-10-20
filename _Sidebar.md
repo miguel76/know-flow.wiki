@@ -9,6 +9,7 @@
 * [Flows](Flows)
 * [Execution Model](Execution-Model)
 * [Composing Flows](Composing-Flows)
+* [Control Structures](Control-Structures)
 * [Flow Builder](Flow-Builder)
 * Engine
 
