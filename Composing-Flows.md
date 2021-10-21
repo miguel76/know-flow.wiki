@@ -1,7 +1,5 @@
 Flows are built on top of each other, composing them through a set of predefined primitives.
 
-**TODO**: add basic compositional primitives
-
 ## Action
 
 The simplest flow is a single _action_.
@@ -19,5 +17,12 @@ that create a new sequence of bindings, passed on to another flow.
 It may access the RDF dataset. There is a predefined set of available operations.
 
 ![data operation](https://github.com/miguel76/know-flow/blob/main/wiki-images/dataOp.png)
+
+## Cascade
+
+The _cascade_ flow is meant to combine an existing flow with a new action to be performed after it.
+The action takes a input the output of the inner flow and may return a new output.
+As the data operation allows any number of operations on data at the beginning of a flow,
+the cascade  allows any number of actions at the end.
 
 ![cascade](https://github.com/miguel76/know-flow/blob/main/wiki-images/cascade.png)
