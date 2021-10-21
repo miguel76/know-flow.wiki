@@ -8,3 +8,5 @@ For example, `Filter` is defined in the SPARQL algebra as a construct `Filter(E,
 During execution, a pattern returns a sequence of bindings.
 In know-flow, the corresponding operation is `Filter(E,*)`, where `*` is a placeholder for the input sequence of binding and `E` is an expression passed as parameter when building the flow.
 
+![filter operation](https://github.com/miguel76/know-flow/blob/main/wiki-images/filterOp.png)
+
