@@ -2,4 +2,8 @@ Flows are built on top of each other, composing them through a set of predefined
 
 **TODO**: add basic compositional primitives
 
-![action](https://viewer.diagrams.net/?border=0&tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=BPMN_flow.drawio&open=Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fmiguel76%2Fknow-flow%2Fmain%2Fdoc%2FBPMN_flow.drawio)
+![action](https://github.com/miguel76/know-flow/blob/main/wiki-images/action.png)
+
+![data operation](https://github.com/miguel76/know-flow/blob/main/wiki-images/dataOp.png)
+
+![cascade](https://github.com/miguel76/know-flow/blob/main/wiki-images/cascade.png)
