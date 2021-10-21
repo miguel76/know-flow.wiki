@@ -10,6 +10,10 @@ The result sequence, anyway, respect the order of the flows.
 
 ![parallel](https://github.com/miguel76/know-flow/blob/main/wiki-images/parallel.png)
 
-## ForEach
+## For Each
+
+The _for each_ flow provides a mechanism for iteration.
+The inner flow is executed once for each element in the input sequence of bindings.
+In each execution, the inner flow receives as input a sequence of length one, containing the current element.
 
 ![forEach](https://github.com/miguel76/know-flow/blob/main/wiki-images/forEach.png)
