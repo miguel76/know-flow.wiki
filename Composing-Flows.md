@@ -15,7 +15,7 @@ It does not access the RDF dataset.
 ## Data Operation
 
 A _data operation_ is a flow that perform some data handling (filtering some values, traversing a graph, etc.)
-that create a new sequence of bindings, passed then to another flow.
+that create a new sequence of bindings, passed on to another flow.
 It may access the RDF dataset. There is a predefined set of available operations.
 
 ![data operation](https://github.com/miguel76/know-flow/blob/main/wiki-images/dataOp.png)
