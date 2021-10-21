@@ -3,6 +3,11 @@ The following primitives provide a way to build more complex flows.
 
 ## Parallel
 
+A _parallel_ flow allows to execute a set of flows on the same input.
+The output of this flow is the sequence (represented as an array) of the outputs of each of the inner flows.
+The flows may be executed in parallel (that is, no execution order is imposed).
+The result sequence, anyway, respect the order of the flows.
+
 ![parallel](https://github.com/miguel76/know-flow/blob/main/wiki-images/parallel.png)
 
 ## ForEach
