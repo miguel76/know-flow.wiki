@@ -10,3 +10,9 @@ In know-flow, the corresponding operation is `Filter(E,*)`, where `*` is a place
 
 ![filter operation](https://github.com/miguel76/know-flow/blob/main/wiki-images/filterOp.png)
 
+The following operations are supported:
+* `Filter(E,*)`
+* `Join(*,P)`
+
+Support for further operations is on the way.
+
