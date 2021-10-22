@@ -5,7 +5,7 @@ In RDF data are organized around _resources_.
 Relations between resources are represented through _triples_, i.e. subject-predicate-object associations.
 Subject and object are a pair of related resources. The predicate is another resource which specify the meaning of the relation.
 Resources used in the predicate role are called _properties_.
-Furthermore, the object of a triple can be a _literal_, i.e. a simple value conforming to some basic _datatype_ as string, integer, date, etc.
+Furthermore, the object of a triple can also be a _literal_, i.e. a simple value conforming to some basic _datatype_ as string, integer, date, etc.
 
 Resources and datatypes in RDF are represented as _IRIs_ (Internationalized Resource Identifiers) which is an extension of web URLs to uniquely identify concepts.
 To reduce the complexity of memorizing and writing down long IRIs, RDF provide a shortening mechanism with which to the initial part of an IRI can be associated an abbreviation, called prefix. Usually IRIs and prefixes are used so that a group of related concepts can be written using the same prefix.
