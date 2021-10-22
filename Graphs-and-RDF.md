@@ -3,7 +3,7 @@ The expected data model is RDF, albeit potentially any data source can be querie
 
 In RDF data are organized around _resources_.
 Relations between resources are represented through _triples_, i.e. subject-predicate-object associations.
-The subject and object is a pair of related resources. The predicate is another resource which specify the meaning of the relation.
+Subject and object are a pair of related resources. The predicate is another resource which specify the meaning of the relation.
 Resources used in the predicate role are called _properties_.
 Furthermore, the object of a triple can be a _literal_, i.e. a simple value conforming to some basic _datatype_ as string, integer, date, etc.
 
