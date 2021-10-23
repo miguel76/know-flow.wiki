@@ -19,4 +19,6 @@ The syntax to build a complete flow is the following one
 fb.op_1(params_1)... .op_n(params_n).next(subflow).apply(fun_1)... .apply(fun_n)
 ```
 
+Where ```ts op_1... op_n```
+
 **TODO**: add description of commands
