@@ -6,7 +6,7 @@ In order to use it, you need to create an instance of `FlowEngine`, passing in t
 let fe = new FlowEngine({
     engine: newComunicaEngine(),
     queryContext: {
-        sources: [{ type: 'sparql', value: 'https://query.wikidata.org/sparql' }]
+        sources: [{ type: 'sparql', value: ... }]
     }
 });
 ```
