@@ -25,3 +25,11 @@ Every part is optional, but to have a complete flow at least the `next` or one `
 Otherwise, the result is a _dangling flow_ that can be later completed by adding one those commands.
 Dangling flows can be useful to avoid redundancy when multiple flows have the initial part in common.
 
+Note that `.next` has a single parameter. It behaves in three different ways, depending on the parameter type:
+* `.next(subflow)`: it connects the current dangling flow with `subflow`;
+* `.next([subflow_1, ... subflow_n])`: it connects the current dangling flow with a parallel composition of `subflow_1`, ... `subflow_n`; 
+* `.next(some_object)`: it traverses `some_object` looking for flows and then connects the current dangling flow with a parallel composition of the flows found; an action composing back the results to input shape is added. 
+
+In any of those three cases, all the optional following `.apply(...)` will happen after all the actions in the subflows.
+
+In addition to the `.apply()` method, `.applyAsync()` can be used in the same role to use an async function.
