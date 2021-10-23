@@ -4,12 +4,7 @@ In order to use the interface, you need to create an instance of FlowBuilder, op
 
 ```ts
 const fb =  new FlowBuilder({
-    prefixes: {
-        'rdf': 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
-        'rdfs': 'http://www.w3.org/2000/01/rdf-schema#',
-        'wd': 'http://www.wikidata.org/entity/',
-        'wdt': 'http://www.wikidata.org/prop/direct/'
-    }
+    prefixes: { ... }
 });
 ```
 
