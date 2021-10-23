@@ -16,7 +16,7 @@ const fb =  new FlowBuilder({
 The syntax to build a complete flow is the following one
 
 ```ts
-fb.op_1(params_1)... .op_n(params_n).next().apply(fun_1)... .apply(fun_n)
+fb.op_1(params_1)... .op_n(params_n).next(subflow).apply(fun_1)... .apply(fun_n)
 ```
 
 **TODO**: add description of commands
