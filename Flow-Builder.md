@@ -4,6 +4,7 @@ In order to use the interface, you need to create an instance of FlowBuilder, op
 
 ```ts
 const fb =  new FlowBuilder({
+    baseIRI: ...,
     prefixes: { ... }
 });
 ```
