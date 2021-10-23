@@ -16,9 +16,16 @@ const fb =  new FlowBuilder({
 The syntax to build a complete flow is the following one
 
 ```ts
-fb.op_1(params_1)... .op_n(params_n).next(subflow).apply(fun_1)... .apply(fun_n)
+fb.op_1(params_1)... .op_n(params_n).next(subflows).apply(fun_1)... .apply(fun_n)
 ```
 
-Where ```ts op_1... op_n```
+where
+* `op_1`... `op_n` are among a set of commands to create specific data operations (e.g., `.filter(expr)` creates `Filter(expr, *)`);
+* `.op_1(params_1)`... `.op_n(params_n)` add a (possibly empty) sequence of data operations;
+* `.next(subflows)` (optional) passes the data to existing flow(s);
+* `.apply(fun_1)`... `.apply(fun_n)` add the cascade call of a (possibly empty) sequence of developer-defined functions.
 
-**TODO**: add description of commands
+Every part is optional, but to have a complete flow at least the `next` or one `apply` must be used.
+Otherwise, the result is a \emph{dangling flow} that can be later completed by adding one those commands.
+Dangling flows can be useful to avoid redundancy when multiple flows have the initial part in common.
+
