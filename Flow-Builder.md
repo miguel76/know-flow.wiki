@@ -26,6 +26,6 @@ where
 * `.apply(fun_1)`... `.apply(fun_n)` add the cascade call of a (possibly empty) sequence of developer-defined functions.
 
 Every part is optional, but to have a complete flow at least the `next` or one `apply` must be used.
-Otherwise, the result is a \emph{dangling flow} that can be later completed by adding one those commands.
+Otherwise, the result is a _dangling flow_ that can be later completed by adding one those commands.
 Dangling flows can be useful to avoid redundancy when multiple flows have the initial part in common.
 
