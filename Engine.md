@@ -1,4 +1,4 @@
-The `FlowEngine` class (currently `TaskEngine` in the code) provides a way to execute flows.
+The `FlowEngine` class provides a way to execute flows.
 
 In order to use it, you need to create an instance of `FlowEngine`, passing in the settings the actual SPARQL engine and its configuration.
 
